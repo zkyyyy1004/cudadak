@@ -4,7 +4,7 @@
 <p align="center">키보드 · 마우스 누를 때마다 기분 좋은 소리가 나는 윈도우 프로그램</p>
 
 <p align="center">
-<a href="https://github.com/zkyyyy1004/cudadak/releases/latest"><b>⬇️ 다운로드 (최신 버전)</b></a>
+<a href="https://github.com/zkyyyy1004/cudadak/raw/main/download/Cudadak.zip"><b>⬇️ 다운로드 (Cudadak.zip)</b></a>
 </p>
 
 <p align="center"><img src="docs/screenshot.png" width="300"></p>
@@ -19,7 +19,7 @@
 
 ## 설치 방법
 
-1. 위의 **다운로드**에서 `Cudadak.zip`을 받아요
+1. 위의 **다운로드**를 눌러 `Cudadak.zip`을 받아요
 2. 우클릭 → **압축 풀기** (zip 안에서 바로 실행하면 안 돼요!)
 3. `Cudadak.exe` 더블클릭
 
