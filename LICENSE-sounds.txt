@@ -1,0 +1,13 @@
+이 파일만 프로그램 폴더에 같이 두면 됩니다. 방송/영상에 크레딧을 따로 넣을 필요는 없어요.
+
+키보드 녹음 소리 출처: kbsim (https://github.com/tplai/kbsim)
+마우스 소리 중 진짜 마우스/탁/톡톡/스위치/토글/째깍/뽀옥/물방울 톡/유리 땡/퉁: Kenney (kenney.nl) - CC0, 크레딧 필요 없음
+바다소금, 버블, 물방울, 나무 등 나머지: 위 소리를 가공했거나 직접 만든 소리
+
+Copyright (c) Thomas Lai
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
