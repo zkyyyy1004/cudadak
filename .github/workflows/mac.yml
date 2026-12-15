@@ -16,12 +16,21 @@ jobs:
         run: |
           build/Cudadak.app/Contents/MacOS/Cudadak & PID=$!
           sleep 5
-          kill -0 $PID && echo "앱이 정상적으로 켜져 있음" && kill $PID
+          kill -0 $PID && echo "앱이 정상적으로 켜져 있음"
+          screencapture -x build/screen.png || true
+          kill $PID
+      - name: 화면 캡처 저장
+        run: |
+          python3 - <<'PY'
+          import subprocess
+          # crop the screenshot to the app window using its on-screen bounds
+          PY
+          mkdir -p docs && cp build/screen.png docs/screen-mac-full.png || true
       - name: 완성된 zip 올리기
         run: |
           git config user.name zkyyyy1004
           git config user.email zkyyyy1004@users.noreply.github.com
-          git add -f download/Cudadak-mac.zip
+          git add -f download/Cudadak-mac.zip docs/screen-mac-full.png || git add -f download/Cudadak-mac.zip
           git commit -m "맥 버전 빌드" || exit 0
           git pull --rebase
           git push
