@@ -20,12 +20,7 @@ jobs:
           screencapture -x build/screen.png || true
           kill $PID
       - name: 화면 캡처 저장
-        run: |
-          python3 - <<'PY'
-          import subprocess
-          # crop the screenshot to the app window using its on-screen bounds
-          PY
-          mkdir -p docs && cp build/screen.png docs/screen-mac-full.png || true
+        run: mkdir -p docs && cp build/screen.png docs/screen-mac-full.png || true
       - name: 완성된 zip 올리기
         run: |
           git config user.name zkyyyy1004
