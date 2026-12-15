@@ -1,7 +1,7 @@
 <p align="center"><img src="src/chara.png" width="140"></p>
 
 <h1 align="center">쿠다닥</h1>
-<p align="center">키보드 · 마우스 누를 때마다 기분 좋은 소리가 나는 윈도우 프로그램</p>
+<p align="center">키보드 · 마우스 누를 때마다 기분 좋은 소리가 나는 프로그램 (윈도우 · Mac)</p>
 
 <p align="center">
 <a href="https://github.com/zkyyyy1004/cudadak/raw/main/download/Cudadak.zip"><b>⬇️ 윈도우 다운로드</b></a>
