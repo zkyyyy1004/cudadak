@@ -1,3 +1,5 @@
 *.exe
 *.zip
+build/
 !download/Cudadak.zip
+!download/Cudadak-mac.zip

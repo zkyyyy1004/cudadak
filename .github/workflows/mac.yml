@@ -1,0 +1,22 @@
+name: Mac 빌드
+on:
+  push:
+    branches: [main]
+    paths: ['mac/**', 'sounds/**', 'src/chara.png', '.github/workflows/mac.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash mac/build.sh
+      - name: 완성된 zip 올리기
+        run: |
+          git config user.name zkyyyy1004
+          git config user.email zkyyyy1004@users.noreply.github.com
+          git add -f download/Cudadak-mac.zip
+          git commit -m "맥 버전 빌드" || exit 0
+          git pull --rebase
+          git push
