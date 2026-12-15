@@ -12,6 +12,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash mac/build.sh
+      - name: 켜보기 검사 (5초 동안 안 꺼지는지)
+        run: |
+          build/Cudadak.app/Contents/MacOS/Cudadak & PID=$!
+          sleep 5
+          kill -0 $PID && echo "앱이 정상적으로 켜져 있음" && kill $PID
       - name: 완성된 zip 올리기
         run: |
           git config user.name zkyyyy1004
