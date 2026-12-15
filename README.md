@@ -4,7 +4,9 @@
 <p align="center">키보드 · 마우스 누를 때마다 기분 좋은 소리가 나는 윈도우 프로그램</p>
 
 <p align="center">
-<a href="https://github.com/zkyyyy1004/cudadak/raw/main/download/Cudadak.zip"><b>⬇️ 다운로드 (Cudadak.zip)</b></a>
+<a href="https://github.com/zkyyyy1004/cudadak/raw/main/download/Cudadak.zip"><b>⬇️ 윈도우 다운로드</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/zkyyyy1004/cudadak/raw/main/download/Cudadak-mac.zip"><b>🍎 Mac 다운로드</b></a>
 </p>
 
 <p align="center"><img src="docs/screenshot.png" width="300"></p>
@@ -17,9 +19,9 @@
 - 키보드 / 마우스 **볼륨 따로** 조절
 - PC 켜면 자동 실행 (트레이에서 조용히 시작)
 
-## 설치 방법
+## 설치 방법 (윈도우)
 
-1. 위의 **다운로드**를 눌러 `Cudadak.zip`을 받아요
+1. 위의 **윈도우 다운로드**를 눌러 `Cudadak.zip`을 받아요
 2. 우클릭 → **압축 풀기** (zip 안에서 바로 실행하면 안 돼요!)
 3. `Cudadak.exe` 더블클릭
 
@@ -28,11 +30,24 @@
 > 개인이 만든 프로그램이라 인증서(서명)가 없어서 뜨는 경고예요.
 > 키 입력을 감지하는 프로그램이라 일부 백신이나 카페 검사기가 오해하기도 해요.
 > 쿠다닥은 키 입력을 **소리 내는 데만** 쓰고, 어디에도 저장하거나 보내지 않아요.
-> 못 믿겠다면 [`src/Cudadak.cs`](src/Cudadak.cs)에서 코드를 전부 확인할 수 있어요.
+> 못 믿겠다면 [`src/Cudadak.cs`](src/Cudadak.cs) (Mac은 [`mac/Cudadak.swift`](mac/Cudadak.swift))에서 코드를 전부 확인할 수 있어요.
 
 <p align="center"><img src="docs/howto.png" width="480"></p>
 
-## 사용법
+## 설치 방법 (Mac)
+
+macOS 13 (Ventura) 이상, M1~M4 · 인텔 Mac 모두 돼요.
+
+1. 위의 **🍎 Mac 다운로드**를 눌러 `Cudadak-mac.zip`을 받고 더블클릭해서 압축을 풀어요 (사파리는 자동으로 풀려요)
+2. 나온 **Cudadak** 앱을 **응용 프로그램** 폴더로 옮겨요
+3. 앱을 더블클릭 → "Apple이 확인할 수 없습니다" 창이 뜨면 **완료**를 눌러 닫아요
+4. **시스템 설정 → 개인정보 보호 및 보안** 맨 아래에서 **그래도 열기** → 한 번 더 **열기**
+5. "손쉬운 사용" 권한을 물어보면 **시스템 설정 열기** → **쿠다닥**을 켜요
+
+> 손쉬운 사용 권한이 있어야 다른 앱에서 키보드를 칠 때도 소리가 나요. 권한을 켜면 쿠다닥이 알아서 바로 적용해요.
+> Mac에서는 창을 닫으면 위쪽 메뉴 막대의 캐릭터 아이콘으로 숨어요. 완전히 끄려면 아이콘 → **종료**.
+
+## 사용법 (윈도우)
 
 - 창의 ✕를 눌러도 꺼지지 않고 오른쪽 아래 **트레이**에 숨어요
 - 완전히 끄기: 트레이 아이콘 **우클릭 → 종료**
@@ -40,7 +55,8 @@
 
 ## 직접 빌드하기
 
-설치할 것 없이 윈도우에 들어 있는 C# 컴파일러로 빌드돼요. `build.bat`을 더블클릭하면 `Cudadak.exe`가 만들어져요.
+- 윈도우: 설치할 것 없이 윈도우에 들어 있는 C# 컴파일러로 빌드돼요. `build.bat`을 더블클릭하면 `Cudadak.exe`가 만들어져요.
+- Mac: `mac/build.sh` (Xcode 명령어 도구 필요). `mac/` 폴더가 바뀌면 GitHub Actions가 자동으로 `download/Cudadak-mac.zip`을 새로 만들어요.
 
 ## 라이선스
 
